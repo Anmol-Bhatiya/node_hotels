@@ -66,7 +66,7 @@ router.get('/:workType',async(req,res)=>{
     }
   });
 
-  // Delete a person by ID
+  // Delete a person by ID 
   
   router.delete('/:id', async (req, res) => {
     try {
